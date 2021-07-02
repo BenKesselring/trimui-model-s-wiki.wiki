@@ -1,4 +1,4 @@
-The stock experience may be enough for most people, but those looking for some extra enhancements and features than what the out of box experience provides, the custom launchers MinUI and GmenuNX are fantastic. 
+The stock experience may be enough for most people, but those looking for some extra enhancements and features than what the out of box experience provides, MinUI and GmenuNX are fantastic. 
 
 Both launchers are simply that, _launchers_. Neither is a complete firmware replacement for the Trimui, and at it's core, the stock OS is still being used. The launchers just provide a different interface and additional features that can't be done with the original interface. MinUI and GMenuNX also both include options to revert to the stock UI at any time.
 
