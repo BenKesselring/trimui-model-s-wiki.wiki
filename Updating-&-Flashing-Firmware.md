@@ -11,3 +11,11 @@ Now, if your system is on a version _lower_ than 0.104, it is a good idea to **m
 * Launch the `PhoenixSuite.exe` from inside your PhoenixSuite folder.
 * Select the "Firmware" tab and click the "Image" button. Navigate to wherever you extracted your files before and select the `trimui_model_S_dark_V0.104_en.img` file
 * PhoenixSuite should prompt you once more for confirmation before flashing. Select "Yes" to begin the flashing process.
+
+You can confirm that the update has gone through via the Settings applet in the stock UI. It should now say `Version 0.104` under Device Info. 
+
+Once you've updated to 0.104, you can safely download the `.zip` update for 0.105 and update via the console's file browser. It is unknown currently whether or not PowKiddy/Trimui plans on making further updates that will require manual flashing.
+
+### Troubleshooting
+If you are having issues getting your device to show up on your PC, you may need to install the Android ADB driver that is included in the PhoenixSuite download from Trimui's website. It should be included under `/PhoenixSuite/Drivers/`.
+
