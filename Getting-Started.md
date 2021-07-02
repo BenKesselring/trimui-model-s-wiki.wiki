@@ -1,5 +1,5 @@
 ## First Steps/Getting Familiar
-In the box, you likely received your system, a USB-C cable and an SD Card (either in a little case or inside your unit itself). Boot your system up and let's get a bit familiar with the stock operating system (we'll be referring to it further as just "Stock OS").
+In the box, you likely received your system, a USB-C cable and an SD Card (either in a little case or inside your unit itself). Boot your system up and let's get a bit familiar with the stock operating system (we'll be referring to it further as just "stock").
 
 ![](http://www.trimui.com/theme/trimui/images/index/main4-01.png)![](http://www.trimui.com/theme/trimui/images/index/main4-02.png)![](http://www.trimui.com/theme/trimui/images/index/main4-03.png)
 
@@ -48,7 +48,7 @@ The settings pane has the following options:
 * Device Info
   * This section lists your model (either Trimui Model S or Powkiddy A66), Serial, Firmware Version, CPU frequency, Memory amount and SD card space.
 * Hardware Test
-  * This applet is useful for testing the keys, display and USB connectivity. **Note** that Stock OS doesn't include any USB functionality, despite the instruction manual saying it does. USB Bridge/ADB connectivity is a feature of both MinUI and GMenuNX respectively. 
+  * This applet is useful for testing the keys, display and USB connectivity. **Note** that the stock UI doesn't include any USB functionality, despite the instruction manual saying it does. USB Bridge/ADB connectivity is a feature of both MinUI and GMenuNX respectively. 
   * SD card and Stress tests shouldn't be run at random but more for testing specific issues.
 
 ### Screen Tearing
