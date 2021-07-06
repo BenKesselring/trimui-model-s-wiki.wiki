@@ -7,7 +7,7 @@ Both launchers are simply that, _launchers_. Neither is a complete firmware repl
 Whichever launcher you chose, it may be a good idea to use a separate SD card other than using the one that came with your device. While some may never have issues with the original card, there are always risks involved with using the generic cards provided with devices like this. If you choose to use the original SD card, it would be wise to format it using something like the SD Card Associations ["SD Formatter"](https://www.sdcard.org/downloads/formatter/). 
 
 ## MinUI
-MinUI aims to take the design language from stock and tidy things up a bit. Enabling advanced menus for emulators and streamlining things are just a few of the key advantages over the stock. Additional emulators and games not part of MinUI by default are available as simple drag-n-drop `.pak` files that can be easily added with little configuration required.
+MinUI aims to take the design language from stock and tidy things up a bit. Enabling advanced menus for emulators and streamlining things are just a few of the key advantages over the stock. MinUI adds a new unified in-game menu that is based off the one used in the stock OS. Differences included disc swapping for PlayStation, being able to access each emulators "advanced" menu for more options and a simplified layout for save states. Additional emulators and games that are not part of MinUI by default are available as simple drag-n-drop `.pak` files that can be easily added with little configuration required.
 
 ### Installation
 Installing MinUI is incredibly easy to do. Once installed, the installer can also be used to update MinUI, so you are free to keep it on your SD card if desired.
@@ -32,9 +32,17 @@ Another devloper, [liartes](https://github.com/liartes), has created some additi
 
 Doom has also been ported to the handheld via the "Chocolate Doom" source port by [neonloop](https://git.crowdedwood.com/chocolate-doom/). You can find it packaged up and bundled into a `*.pak` [here](https://github.com/tiduscrying/Chocolate-Doom-for-MinUI).
 
-## GmenuNX
-GmenuNX is a more advanced launcher that will be familiar to those who have messed with OpenDingux or RetroFW based devices in the past. Utilizing the somewhat popular Gmenu interface, GmenuNX allows access to additional emulators, games and apps that otherwise couldn't be launched via the stock launcher. Some applications that were ported to the PowKiddy v/q90 via MiyooCFW are also usable on GmenuNX with little to no modification.
+## GMenuNX
+GMenuNX is a more advanced launcher that will be familiar to those who have messed with OpenDingux or RetroFW based devices in the past. Utilizing the somewhat popular GMenu interface, GMenuNX allows access to additional emulators, games and apps that otherwise couldn't be launched via the stock launcher. GMenuNX also has the ability to launch the stock emulators and games using the normal stock interface. Some additional applications and games that were ported to the PowKiddy v/q90 via MiyooCFW are also usable on GMenuNX with little modification.
 
 ### Installation
+* Fetch the latest version from developer eggs' Dropbox folder [here](https://www.dropbox.com/sh/5e9xwvp672vt8cr/AAAkfmYQeqdAalPiTramOz9Ma?lst=). It should be like `Trimui_GMenuNX_YYMMDD.zip`, based on the date it was released.
+* Extract the release somewhere safe and convenient on your computer. You will have a few folders, `Apps`, `lib`, and `Roms` along with some files `TrimuiUpdate_GmenuNX.zip`, `TrimuiUpdate_GMenuNX_MinUImenu.zip`, `Trimui_gmenunx_en.txt` and `Trimui_gmenunx_jp.txt`.
+  * You have the choice to install GMenuNX with or without MinUI's additional unified in-game menu. You can do so with the `TrimuiUpdate_GMenuNX_MinUImenu.zip` installer.
+* Using an SD card reader on your PC, plug in the card you intend to use for MinUI. 
+   * Note that GmenuNX uses the same folder structure as the stock UI does, so all of your Roms should show up in their respective emulators lists. If they aren't visible by default, they can be easily added via GMenu itself.
+* Copy the `Apps`, `libs, and `Roms` folder to your SD card along with your desired `TrimuiUpdate_GmenuNX` zip file. Eject your card and insert it back into your system.
+* Boot up your device and navigate to the "Files" app. At the bottom of the list you should see the `TrimuiUpdate_GMenuNX.zip` file. Select it to install GMenuNX.
+* It should only take a few seconds until you are launched into GMenuNX.
 
 ### Additional Games, Systems and Tools
