@@ -6,8 +6,35 @@ Both launchers are simply that, _launchers_. Neither is a complete firmware repl
 
 Whichever launcher you chose, it may be a good idea to use a separate SD card other than using the one that came with your device. While some may never have issues with the original card, there are always risks involved with using the generic cards provided with devices like this. If you choose to use the original SD card, it would be wise to format it using something like the SD Card Associations ["SD Formatter"](https://www.sdcard.org/downloads/formatter/). 
 
-### Installing MinUI
-**MinUI** aims to take the design language from stock and tidy things up a bit. Enabling advanced menus for emulators and streamlining things are just a few of the key advantages over the stock. Additional emulators and games not part of MinUI by default are available as simple drag-n-drop `.pak` files that can be easily added with little configuration required.
+## MinUI
+MinUI aims to take the design language from stock and tidy things up a bit. Enabling advanced menus for emulators and streamlining things are just a few of the key advantages over the stock. Additional emulators and games not part of MinUI by default are available as simple drag-n-drop `.pak` files that can be easily added with little configuration required.
 
-### Installing GmenuNX
-**GmenuNX** is a more advanced launcher that will be familiar to those who have messed with OpenDingux or RetroFW based devices in the past. Utilizing the somewhat popular Gmenu interface, GmenuNX allows access to additional emulators, games and apps that otherwise couldn't be launched via the stock launcher. Some applications that were ported to the PowKiddy v/q90 via MiyooCFW are also usable on GmenuNX with little to no modification.
+### Installation
+Installing MinUI is incredibly easy to do. Once installed, the installer can also be used to update MinUI, so you are free to keep it on your SD card if desired.
+
+* First thing first, go download the latest release of MinUI from [here](https://github.com/shauninman/MinUI/releases/)
+* Extract the release somewhere safe and convenient on your computer. You should have four items, `Roms`, `readme.txt`, `TrimuiUpdate_MinUI.zip` and `version.txt`.
+* Using an SD card reader on your PC, plug in the card you intend to use for MinUI. 
+   * Note that MinUI uses a different, more natural folder structure for Emulators and Roms. If you keep the `Roms` folder from your stock SD card, **you will have to rename the folders for MinUI to see and use them**. You can look in the `Roms` folder from the MinUI archive you downloaded to see the folder names MinUI expects to see.
+* Copy over the `Roms` folder and the `TrimuiUpdate_MinUI.zip` folder (still zipped!) onto the root of your SD card. Once done copying, eject the card and insert it back into your system.
+* Boot up your device and navigate to the "Files" app. At the bottom of the list you should see the `TrimuiUpdate_MinUI.zip` file. Select it to install MinUI.
+* You should see a progress bar indicating that MinUI is copying all of it's files to the right places. Once it completes, you will be launched into MinUI and be greeted with instructions on putting MinUI to sleep.
+
+### Additional Games, Systems and Tools
+Launching "Tips" from within the "Tools" menu in MinUI will show you a variety of tips and tricks about MinUI. In addition to these, you will be able to find QR codes for some additional games ported to MinUI by the developer [shauniman](https://github.com/shauninman) such as Cave Story and VVVVVV. Installing these is incredibly easy and will usually involve copying a `*.pak` folder to the `\Games\` directory on your MinUI SD card. 
+
+Japanese site "[hebinotsubo](https://sites.google.com/view/hebinotsubo/)" has uploaded a little add-on pack that adds additional menu entries for some of MinUI's supported emulators for systems such as the NEC SuperGrafx and Turbo CD, the Sega 32X and Sega Mega CD. That is available [here](https://drive.google.com/uc?id=1zlFjHXcyfuGqPp9c33cuRcY7lCiopFNS).
+
+Another devloper, [liartes](https://github.com/liartes), has created some additional emulators that utilize MinUI's uniform in-game-menu. You can find these here:
+* [Arnold](https://github.com/liartes/arnold_gcw0/releases/tag/arnold_trimui_20210622_) - Arnold Amstrad GX4000
+* [Stella](https://github.com/liartes/Stella-3.9.3/releases/tag/stella-trimui-20210628) - Atari 2600
+* [GnGeo](https://github.com/liartes/gngeo/releases/tag/gngeo-trimui-20210701) - Neo Geo AES/MVS
+
+Doom has also been ported to the handheld via the "Chocolate Doom" source port by [neonloop](https://git.crowdedwood.com/chocolate-doom/). You can find it packaged up and bundled into a `*.pak` via [this repo](https://github.com/tiduscrying/Chocolate-Doom-for-MinUI).
+
+## GmenuNX
+GmenuNX is a more advanced launcher that will be familiar to those who have messed with OpenDingux or RetroFW based devices in the past. Utilizing the somewhat popular Gmenu interface, GmenuNX allows access to additional emulators, games and apps that otherwise couldn't be launched via the stock launcher. Some applications that were ported to the PowKiddy v/q90 via MiyooCFW are also usable on GmenuNX with little to no modification.
+
+### Installation
+
+### Additional Games, Systems and Tools
