@@ -41,7 +41,7 @@ GMenuNX is a more advanced launcher that will be familiar to those who have mess
   * You have the choice to install GMenuNX with or without MinUI's additional unified in-game menu. You can do so with the `TrimuiUpdate_GMenuNX_MinUImenu.zip` installer.
 * Using an SD card reader on your PC, plug in the card you intend to use for MinUI. 
    * Note that GmenuNX uses the same folder structure as the stock UI does, so all of your Roms should show up in their respective emulators lists. If they aren't visible by default, they can be easily added via GMenu itself.
-* Copy the `Apps`, `libs, and `Roms` folder to your SD card along with your desired `TrimuiUpdate_GmenuNX` zip file. Eject your card and insert it back into your system.
+* Copy the `Apps`, `libs`, and `Roms` folder to your SD card along with your desired `TrimuiUpdate_GmenuNX` zip file. Eject your card and insert it back into your system.
 * Boot up your device and navigate to the "Files" app. At the bottom of the list you should see the `TrimuiUpdate_GMenuNX.zip` file. Select it to install GMenuNX.
 * It should only take a few seconds until you are launched into GMenuNX.
 
