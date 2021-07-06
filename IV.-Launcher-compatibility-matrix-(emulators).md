@@ -1,6 +1,5 @@
 |System| Stock UI | MinUI | GmenuNX |
 |---|---|---|---|
-|Arcade/Mame| ✓ | | ✓ <sup>3</sup> |
 |Nintendo NES/Famicom| ✓ | ✓ | ✓ |
 |Nintendo SNES/Super Famicom| ✓ | ✓ | ✓ |
 |Nintendo GameBoy/GameBoy Color| ✓ <sup>1</sup> | ✓ | ✓ |
@@ -14,8 +13,8 @@
 |NEC SuperGrafx| ✓ | ✓ | ✓ |
 |NEC Turbo CD/PC-CD| ✓ | ✓ | ✓ |
 |NEC PC88 | | | ✓ |
-
-|SNK Neo Geo| ✓ | ✓ <sup>2</sup> | ✓ <sup>2</sup> |
+|Arcade/Mame| ✓ | | ✓ <sup>3</sup> |
+|SNK Neo Geo| ✓ <sup>1</sup> | ✓ <sup>2</sup> | ✓ <sup>2</sup> |
 |SNK Neo Geo Pocket/Neo Geo Pocket Color| | ✓ | ✓ |
 |Bandai WonderSwan/WonderSwan Color| | ✓ | ✓ |
 |Amstrad GX4000| | ✓ <sup>2</sup> | |
