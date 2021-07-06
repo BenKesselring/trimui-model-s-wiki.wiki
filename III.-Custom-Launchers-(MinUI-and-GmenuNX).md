@@ -30,7 +30,7 @@ Another devloper, [liartes](https://github.com/liartes), has created some additi
 * [Stella](https://github.com/liartes/Stella-3.9.3/releases/tag/stella-trimui-20210628) - Atari 2600
 * [GnGeo](https://github.com/liartes/gngeo/releases/tag/gngeo-trimui-20210701) - Neo Geo AES/MVS
 
-Doom has also been ported to the handheld via the "Chocolate Doom" source port by [neonloop](https://git.crowdedwood.com/chocolate-doom/). You can find it packaged up and bundled into a `*.pak` via [this repo](https://github.com/tiduscrying/Chocolate-Doom-for-MinUI).
+Doom has also been ported to the handheld via the "Chocolate Doom" source port by [neonloop](https://git.crowdedwood.com/chocolate-doom/). You can find it packaged up and bundled into a `*.pak` [here](https://github.com/tiduscrying/Chocolate-Doom-for-MinUI).
 
 ## GmenuNX
 GmenuNX is a more advanced launcher that will be familiar to those who have messed with OpenDingux or RetroFW based devices in the past. Utilizing the somewhat popular Gmenu interface, GmenuNX allows access to additional emulators, games and apps that otherwise couldn't be launched via the stock launcher. Some applications that were ported to the PowKiddy v/q90 via MiyooCFW are also usable on GmenuNX with little to no modification.
