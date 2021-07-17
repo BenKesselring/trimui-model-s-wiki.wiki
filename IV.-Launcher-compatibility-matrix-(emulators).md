@@ -18,6 +18,9 @@
 |SNK Neo Geo Pocket/Neo Geo Pocket Color| | ✓ | ✓ |
 |Bandai WonderSwan/WonderSwan Color| | ✓ | ✓ |
 |Amstrad GX4000| | ✓ <sup>2</sup> | |
+|Atari Lynx| |✓|✓| 
+|Atari 2600| |✓| | 
+|Pico 8| |✓| |
 
 
 **1** - ROMs placed in another systems folder (eg. Sega Master System goes with GameGear)
