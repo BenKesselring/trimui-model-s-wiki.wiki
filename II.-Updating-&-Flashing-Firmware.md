@@ -8,6 +8,7 @@ Now, if your system is on a version _lower_ than 0.104, it is a good idea to **m
 * Download the recovery zip above and extract it to whatever folder is convenient.
 * Inside the folder you will have `PhoenixSuite.zip`, `how_to_update.doc`, and `trimui_model_S_dark_V0.104_en.img`. Extract `PhoenixSuite.zip` into it's own folder and enter it.
 * Turn off your system and remove your SD card. Plug your TrimUi into your computer via a compatible USB-C to USB-A adapter. It should pop-up as a generic USB (or Android) device.
+  * You MAY need to press both L & R triggers at the same time while booting to boot your device into flash mode.
 * Launch the `PhoenixSuite.exe` from inside your PhoenixSuite folder.
 * Select the "Firmware" tab and click the "Image" button. Navigate to wherever you extracted your files before and select the `trimui_model_S_dark_V0.104_en.img` file
 * PhoenixSuite should prompt you once more for confirmation before flashing. Select "Yes" to begin the flashing process.
