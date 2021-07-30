@@ -20,7 +20,7 @@
 |Amstrad GX4000| | ✓<sup>2</sup> | |
 |Atari Lynx| |✓|✓| 
 |Atari 2600| |✓<sup>2</sup>| | 
-|Pico 8| |✓<sup>2</sup>| |
+|Pico 8| |✓<sup>2</sup>|✓<sup>2</sup>|
 
 
 **1** - ROMs placed in another systems folder (eg. Sega Master System goes with GameGear)
