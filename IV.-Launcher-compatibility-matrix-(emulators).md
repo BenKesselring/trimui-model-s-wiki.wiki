@@ -27,7 +27,7 @@
 
 **2** - Requires additional installation/setup
 
-**3** - Multiple Emulators available
+**3** - Multiple options available. Both the Stock UI's Arcade emulator (based off FBA 0.2.96.71) and Mame4All are available.
 
 **t** - System specific compatibility list available [here](https://docs.google.com/spreadsheets/d/1mDB6Qnlc-jM6bTAuBO2p-vO2nb5thcqSB2_IpNFr6G8/edit#gid0)
 
