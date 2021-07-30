@@ -39,8 +39,6 @@ Both MinUI and GmenuNX give you options for connecting to your TrimUI via ADB (A
 
 ![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/WebADB/Snipaste_2021-07-29_22-00-47.png)
 ## Changing the boot logo
-![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/boot-logos/trimui_logos.png)
-
 Thanks to a script created by [Eggs](https://www.dropbox.com/s/6pd0du3kjkda5jv/bootlogo_changer.zip) and images made by Japanese blog "[hebinotsubo](https://drive.google.com/uc?id=1NsXr6-W7O77KFdpiOntiQVJubtavmbQ6)", we can change the screen that is displayed when first turning on your TrimUI with a handy-dandy script. By default, you would have to download the images all independently and then rename the script provided by eggs to match the image you want to set as your boot-logo. I streamlined the process and just made scripts for each image and put them in an archive [here](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/boot-logos/bootlogos.zip). If you want to create your own logo, the image file has to be in `*.bmp` format and cannot exceed 512KB.
 
 1. Download the archive linked above and extract it to your SD card. You should have a folder titled "boot-logos".
@@ -49,6 +47,8 @@ Thanks to a script created by [Eggs](https://www.dropbox.com/s/6pd0du3kjkda5jv/b
 4. From within commander, navigate to wherever you extracted your "boot-logos" folder. Enter it.
 5. Based on which image you want to set as your boot logo, select the `.sh` file that matches it and then select "execute". This will apply the image and exit you back to your launcher without any indication it went through -- that's normal.
 6. Reboot your system and enjoy your new logo! 
+
+![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/boot-logos/trimui_logos.png)
 ## Skinning the stock UI
 
 ## Using Headphones via USB-C
