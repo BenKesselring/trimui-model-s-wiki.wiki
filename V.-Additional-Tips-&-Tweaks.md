@@ -39,10 +39,17 @@ Both MinUI and GmenuNX give you options for connecting to your TrimUI via ADB (A
 
 ![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/WebADB/Snipaste_2021-07-29_22-00-47.png)
 ## Changing the boot logo
+Once again thanks to the developer "eggs" and Japanese blog "hebinotsubo", we can change the screen that is displayed when first turning on your TrimUI with a handy-dandy script. 
+1. Download the script [here](https://www.dropbox.com/s/6pd0du3kjkda5jv/bootlogo_changer.zip) and extract it someplace on your SD card. By default you will only have scripts for the "Welcome" and "TrimUI" logos.
+2. Download the additional boot logos from [here](https://drive.google.com/uc?id=1NsXr6-W7O77KFdpiOntiQVJubtavmbQ6) and extract them into the `bootlogo_changer` folder.
+3. You should have two `*.sh` scripts already. Copy either one and then rename it to the same name as the picture you wish to use as a boot logo. Eg.: `TRI_GM.bmp` would get a script titled `TRI_GM.sh`.
+4. Via either GmenuNX or MinUI, launch your Commander application and navigate to the folder where you extracted your script and image. Select the file in Commander and press "execute" to run it. 
+5. Exit Commander and then reboot your system. The boot logo should be changed accordingly. 
 
+![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/boot-logos/trimui_logos.png) 
 ## Skinning the stock UI
 
-## Powkiddy/TrimUI stickers and emblems
+## Using Headphones via USB-C
 
 ## Compatible cases
 
