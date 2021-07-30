@@ -18,6 +18,10 @@ System | BIOS name | Location (MinUI) | Location (GmenuNX)
 **3** - _Definitely_ not necessary, but if you want GameBoy Color boot logos, you can put this on the SD card for them. More a cosmetic thing than a practical one as it seems Gambatte is able to handle pretty much everything with the internal emulated BIOS. 
 
 **4** - Enhanced options such as setting region on boot and an in-game menu with cheats can be accessed using the [Neo Geo UNIBIOS](http://unibios.free.fr/download.html). Download the linked archive and extract the `uni-bios.bin` file to your PC. Open up your already (legally) obtained `NEO GEO.zip` without extracting (using a program like 7Zip or WinRAR) and add the `uni-bios.bin` file to the archive. You can set the "system" for GnGeo to "Unibios" by adding a line to the file called `gngeorc` under `/Roms/NEOGEO/.gngeo` for MinUI or `/Apps/GnGeo` for GmenuNX saying `system unibios` 
+### GameBoy/GameBoy Color Enhancements (colorization/borders)
+MinUI and GmenuNX use the same emulator for GB/GBC called "Gambatte". This emulator allows you to do a few things to customize the look of games. Normal GameBoy games can be colorized or use a different palette than the default pea-green that represents the original GameBoy. Both GameBoy and GameBoy Color games can use borders as well to fill in the sides of the screen that aren't used when using any scaling option other than full-screen. 
+
+
  
 ## Managing device via USB
 Both MinUI and GmenuNX give you options for connecting to your TrimUI via ADB (Android Debug Bridge). You can issue commands, upload files over USB and manage the contents of your SD card (and NAND, so be careful!) using `adb` via your Terminal/Command line _or_ through something like the _very convenient_ [WebADB](https://app.webadb.com/#/). It's worth noting that you may need the ADB driver for your device if it is not already installed. You can install this on Windows  by going into Device Manager.
