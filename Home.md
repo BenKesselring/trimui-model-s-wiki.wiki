@@ -7,6 +7,7 @@ This is just a basic Wiki for the Trimui Model S (also known as the PowKiddy A66
 * CPU: Alwinner F1C200S ARM9 @ 408MHz
 * RAM: 64MB
 * Storage: No onboard usable storage; MicroSD cards up to 64GB supported
+* Display: 2.0 inch (50.8mm) 320x240 LCD
 * Battery: 600mAh
 * OS: Custom Linux OS; Based off [TinaLinux](https://github.com/tinalinux)
 * Avg. Price: $35-40 USD
