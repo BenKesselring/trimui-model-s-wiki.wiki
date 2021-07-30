@@ -26,9 +26,10 @@ Launching "Tips" from within the "Tools" menu in MinUI will show you a variety o
 Japanese site "[hebinotsubo](https://sites.google.com/view/hebinotsubo/)" has uploaded a little add-on pack that adds additional menu entries for some of MinUI's supported emulators for systems such as the NEC SuperGrafx and Turbo CD, the Sega 32X and Sega Mega CD. That is available [here](https://drive.google.com/uc?id=1zlFjHXcyfuGqPp9c33cuRcY7lCiopFNS).
 
 Another devloper, [liartes](https://github.com/liartes), has created some additional emulators that utilize MinUI's uniform in-game-menu. You can find these here:
-* [Arnold](https://github.com/liartes/arnold_gcw0/releases/tag/arnold_trimui_20210622_) - Arnold Amstrad GX4000
-* [Stella](https://github.com/liartes/Stella-3.9.3/releases/tag/stella-trimui-20210628) - Atari 2600
-* [GnGeo](https://github.com/liartes/gngeo/releases/tag/gngeo-trimui-20210701) - Neo Geo AES/MVS
+* [Arnold](https://github.com/liartes/arnold_gcw0/releases) - Arnold Amstrad GX4000
+* [Stella](https://github.com/liartes/Stella-3.9.3/releases) - Atari 2600
+* [GnGeo](https://github.com/liartes/gngeo/releases) - Neo Geo AES/MVS
+* [Retro8](https://github.com/liartes/retro8/releases) - Lexaloffline Pico 8
 
 Doom has also been ported to the handheld via the "Chocolate Doom" source port by [neonloop](https://git.crowdedwood.com/chocolate-doom/). You can find it packaged up and bundled into a `*.pak` [here](https://github.com/tiduscrying/Chocolate-Doom-for-MinUI).
 
@@ -46,3 +47,6 @@ GMenuNX is a more advanced launcher that will be familiar to those who have mess
 * It should only take a few seconds until you are launched into GMenuNX.
 
 ### Additional Games, Systems and Tools
+Some apps and games from MiyooCFW are compatible GmenuNX with little to no modification. You can download a few of those here
+
+A few games work, but have some control intricacies. Developer AgvirtheSilent off the RetroGameHandhelds Discord has added control remaps for Crait's MidnightWild and CircuitDude. 
