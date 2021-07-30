@@ -37,7 +37,7 @@ Both MinUI and GmenuNX give you options for connecting to your TrimUI via ADB (A
 5. Your device should populate here. Select it and then click "Connect" to... connect.
 6. From here you should be able to select other options and browse the files of your device. Note that issuing other ADB commands won't work, but traditional Linux commands _can_ be issued via the Terminal Emulator option. 
 
-![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/WebADB/Snipaste_2021-07-29_22-00-34.png)
+![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/WebADB/Snipaste_2021-07-29_22-00-47.png)
 ## Changing the boot logo
 
 ## Skinning the stock UI
