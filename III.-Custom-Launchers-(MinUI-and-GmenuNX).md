@@ -48,5 +48,3 @@ GMenuNX is a more advanced launcher that will be familiar to those who have mess
 
 ### Additional Games, Systems and Tools
 Some apps and games from MiyooCFW are compatible GmenuNX with little to no modification. You can download a few of those here
-
-A few games work, but have some control intricacies. Developer AgvirtheSilent off the RetroGameHandhelds Discord has added control remaps for Crait's MidnightWild and CircuitDude. 
