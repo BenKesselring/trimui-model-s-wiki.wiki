@@ -20,7 +20,24 @@ System | BIOS name | Location (MinUI) | Location (GmenuNX)
 **4** - Enhanced options such as setting region on boot and an in-game menu with cheats can be accessed using the [Neo Geo UNIBIOS](http://unibios.free.fr/download.html). Download the linked archive and extract the `uni-bios.bin` file to your PC. Open up your already (legally) obtained `NEO GEO.zip` without extracting (using a program like 7Zip or WinRAR) and add the `uni-bios.bin` file to the archive. You can set the "system" for GnGeo to "Unibios" by adding a line to the file called `gngeorc` under `/Roms/NEOGEO/.gngeo` for MinUI or `/Apps/GnGeo` for GmenuNX saying `system unibios` 
  
 ## Managing device via USB
+Both MinUI and GmenuNX give you options for connecting to your TrimUI via ADB (Android Debug Bridge). You can issue commands, upload files over USB and manage the contents of your SD card (and NAND, so be careful!) using `adb` via your Terminal/Command line _or_ through something like the _very convenient_ [WebADB](https://app.webadb.com/#/). It's worth noting that you may need the ADB driver for your device if it is not already installed. You can install this on Windows  by going into Device Manager.
+### Enable ADB through MinUI
+1. With your TrimUI connected to your PC via USB, turn on your system and navigate to "Tools".
+2. Under tools, you will have an entry titled "USB Bridge". Select it.
+3. You should be greeted with a menu saying "Bridge is not running". Press "A" to start the USB bridge.
+4. We'll be using WebADB for this example. Open WebADB and locate "Available Devices" on the left-hand side of the screen.
+5. Your device should populate here. Select it and then click "Connect" to... connect.
+6. From here you should be able to select other options and browse the files of your device. Note that issuing other ADB commands won't work, but traditional Linux commands _can_ be issued via the Terminal Emulator option.
 
+### Enable ADB through GmenuNX
+1. With your TrimUI connected to your PC via USB, turn on the system and navigate to "Apps".
+2. Under Apps, you will have an option called "ADB". Select it.
+3. This will automatically open the connection to receive ADB commands and kick you back to the main menu. This is normal.
+4. We'll be using WebADB for this example. Open WebADB and locate "Available Devices" on the left-hand side of the screen.
+5. Your device should populate here. Select it and then click "Connect" to... connect.
+6. From here you should be able to select other options and browse the files of your device. Note that issuing other ADB commands won't work, but traditional Linux commands _can_ be issued via the Terminal Emulator option. 
+
+![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/WebADB/Snipaste_2021-07-29_22-00-34.png)
 ## Changing the boot logo
 
 ## Skinning the stock UI
