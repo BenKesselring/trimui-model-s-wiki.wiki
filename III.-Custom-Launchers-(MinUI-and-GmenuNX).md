@@ -47,41 +47,43 @@ GMenuNX is a more advanced launcher that will be familiar to those who have mess
 * It should only take a few seconds until you are launched into GMenuNX.
 
 ### Additional Games, Systems and Tools
+
+#### MiyooCFW
 Some apps and games from MiyooCFW are compatible GmenuNX with little to no modification. Do note that some of them have issues graphically or with control bindings. These may be fixed further down the line, but for now are being posted as-is. 
 
 Type | Name | Details | Status |
 -----|------|---------|--------|
-App  | mplayer | Media player | Personally untested
-App  | ST | ??? | Personally untested
-Emulator | bittboy-msx | MSX Emulator | Personally untested
-Emulator | crocods | Amstrad CPC 6128 Emulator |Personally untested
-Emulator | Frodo2go| Commodore 64 Emulator | Personally untested
-Emulator | gambatte| GameBoy & GameBoy Color Emulator | Untested, but not necessary; Already included with GmenuNX
-Emulator | gpsp_rumble| GameBoy Advance Emulator | Untested, but not necessary; Already included with GmenuNX
-Emulator | Handy | Atari Lynx Emulator | Untested, but not necessary; Already included with GmenuNX
-Emulator | ngpcemu | NeoGeo Pocket/NeoGeo Pocket Color Emulator | Untested, but not necessary; Already included with GmenuNX
-Emulator | oswan | Bandai Wonderswan Emulator | Untested, but not necessary; Already included with GmenuNX
-Emulator | pico8 | Lexaloffline Pico 8 Simulator | Untested, but not necessary; Use port done by Liartes
-Emulator | PocketSNES | Super Nintendo Emulator | Untested, but not necessary; Already included with GmenuNX
-Emulator | PokeMini | Pokemon Mini Emulator | Untested, but not necessary; Already included with GmenuNX
-Emulator | smsplusgx | Sega MasterSystem & GameGear Emulator | Untested, but not necessary; Already included with GmenuNX
-Emulator | snes9x4d | Super Nintendo Emulator | Untested, but not necessary; Already included with GmenuNX
-Emulator | Speccy | Sinclair ZX Spectrum Emulator | Personally untested
-Emulator | Stella | Atari 2600 Emulator | Untested, but not necessary; Use port done by Liartes
-Emulator | Vectrex | Vectrex Emulator | Untested
-Game | Canonball | Canonball game port | Needs additional files
-Game | CaveStory | CaveStory game port | Works great, may need files remapped. SDL Cursor always in top-left corner of screen
-Game | CircuitDude | Circuit Dude game by Crait | Works great. Launch `CircuitDude.sh` instead of game binary for remapped controls
-Game | EvilAustrailians | Evil Australians game | Works great
-Game | gnp | Ganbare Natsuki-san Portable port | Severe graphical issues, currently unplayable
-Game | Heroes | Heroes of Might and Magic game port | Severe graphical issues, Currently unplayable
-Game | Methane | Super Methane Bros. Port | Severe graphical issues, Currently unplayable
-Game | MidnightWild | Midnight Wild game by Crait | Works great. Launch `MidnightWild.sh` instead of game binary for remapped controls
-Game | OpenTyrain | OpenTyrian shmup port | Works great
-Game | Quake | Quake game port | Requires additional files; Place full `id1` folder under `/Apps/Games/quake`
-Game | Quake 2 | Quake 2 port | Requires additional files; Place full `baseq2` folder under `Apps/Games/quake2`
-Game | SOD | Wolfenstein Spear of Destiny port | Requires additional files; Place full `*.SOD` game files under `/Apps/Games/sod/`. Controls limited to face buttons only
-Game | stransball2 | Stransball arcade game port | Severe grapical issues, Currently unplayable
-Game | yatka | "Yet Another Tetris Klone" port | Works great
+**App** | mplayer | Media player | Personally untested
+**App**  | ST | ??? | Personally untested
+**Emulator** | bittboy-msx | MSX Emulator | Personally untested
+**Emulator** | crocods | Amstrad CPC 6128 Emulator |Personally untested
+**Emulator** | Frodo2go| Commodore 64 Emulator | Personally untested
+**Emulator**| gambatte| GameBoy & GameBoy Color Emulator | Untested, but not necessary; Already included with GmenuNX
+**Emulator**| gpsp_rumble| GameBoy Advance Emulator | Untested, but not necessary; Already included with GmenuNX
+**Emulator** | Handy | Atari Lynx Emulator | Untested, but not necessary; Already included with GmenuNX
+**Emulator** | ngpcemu | NeoGeo Pocket/NeoGeo Pocket Color Emulator | Untested, but not necessary; Already included with GmenuNX
+**Emulator** | oswan | Bandai Wonderswan Emulator | Untested, but not necessary; Already included with GmenuNX
+**Emulator** | pico8 | Lexaloffline Pico 8 Simulator | Untested, but not necessary; Use port done by Liartes
+**Emulator** | PocketSNES | Super Nintendo Emulator | Untested, but not necessary; Already included with GmenuNX
+**Emulator** | PokeMini | Pokemon Mini Emulator | Untested, but not necessary; Already included with GmenuNX
+**Emulator** | smsplusgx | Sega MasterSystem & GameGear Emulator | Untested, but not necessary; Already included with GmenuNX
+**Emulator** | snes9x4d | Super Nintendo Emulator | Untested, but not necessary; Already included with GmenuNX
+**Emulator** | Speccy | Sinclair ZX Spectrum Emulator | Personally untested
+**Emulator** | Stella | Atari 2600 Emulator | Untested, but not necessary; Use port done by Liartes
+**Emulator** | Vectrex | Vectrex Emulator | Untested
+**Game** | Canonball | Canonball game port | Needs additional files
+**Game** | CaveStory | CaveStory game port | Works great, may need files remapped. SDL Cursor always in top-left corner of screen
+**Game** | CircuitDude | Circuit Dude game by Crait | Works great. Launch `CircuitDude.sh` instead of game binary for remapped controls
+**Game** | EvilAustrailians | Evil Australians game | Works great
+**Game** | gnp | Ganbare Natsuki-san Portable port | Severe graphical issues, currently unplayable
+**Game** | Heroes | Heroes of Might and Magic game port | Severe graphical issues, Currently unplayable
+**Game** | Methane | Super Methane Bros. Port | Severe graphical issues, Currently unplayable
+**Game** | MidnightWild | Midnight Wild game by Crait | Works great. Launch `MidnightWild.sh` instead of game binary for remapped controls
+**Game** | OpenTyrain | OpenTyrian shmup port | Works great
+**Game** | Quake | Quake game port | Requires additional files; Place full `id1` folder under `/Apps/Games/quake`
+**Game** | Quake 2 | Quake 2 port | Requires additional files; Place full `baseq2` folder under `Apps/Games/quake2`
+**Game** | SOD | Wolfenstein Spear of Destiny port | Requires additional files; Place full `*.SOD` game files under `/Apps/Games/sod/`. Controls limited to face buttons only
+**Game** | stransball2 | Stransball arcade game port | Severe grapical issues, Currently unplayable
+**Game** | yatka | "Yet Another Tetris Klone" port | Works great
 
 
