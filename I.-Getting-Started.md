@@ -1,9 +1,9 @@
 ## First Steps/Getting Familiar
-In the box, you likely received your system, a USB-C cable and an SD Card (either in a little case or inside your unit itself). Boot your system up and let's get a bit familiar with the stock operating system (we'll be referring to it further as just "stock").
+In the box, you likely received your system, a USB-C cable and an SD Card (either in a little case or inside your unit itself). Boot your system up and let's get a bit familiar with the default user experience (we'll be referring to it further as just "stock").
 
 ![](http://www.trimui.com/theme/trimui/images/index/main4-01.png)![](http://www.trimui.com/theme/trimui/images/index/main4-02.png)![](http://www.trimui.com/theme/trimui/images/index/main4-03.png)
 
-By default, the Trimui's stock interface is layed out with mutliple sections:
+By default, the Trimui's stock interface is laid out with multiple sections:
 * **Favorite** - where favorited games from across the system's various emulators live
 * **Retrogame** - where all emulated systems live (more info on included systems below)
 * **Game** - where pre-included Linux games live. Only three are included, despite the website promising more.
@@ -52,6 +52,6 @@ The settings pane has the following options:
   * SD card and Stress tests shouldn't be run at random but more for testing specific issues.
 
 ### Screen Tearing
-Out of the box, the stock OS exhibits a great deal of screen tearing, visible in many games with horizontal scrolling. It appears that the screen is "cut" or "torn" in half, making part of the image almost split from the rest during motion. This has been remedied a bit with further firmware updates but most significantly with firmware version 0.104. Most units will come with this pre-installed out of the box, but details on upgrading your system will be included in this Wiki. 
+Out of the box, the stock UI exhibits a great deal of screen tearing, visible in many games with horizontal scrolling. It appears that the screen is "cut" or "torn" in half, making part of the image almost split from the rest during motion. This has been remedied a bit with further firmware updates but most significantly with firmware version 0.104. Most units will come with this pre-installed out of the box, but details on upgrading your system will be included in this Wiki. 
 
 Both custom launchers MinUI and GmenuNX have done a great deal on their own to further resolve issues with screen tearing. Recent updates to both have resulted in almost getting rid of the issue entirely! It is therefore STRONGLY recommended switching to either once your system is up-to-date and all backed up. 
