@@ -86,4 +86,7 @@ Type | Name | Details | Status |
 **Game** | stransball2 | Stransball arcade game port | Severe grapical issues, Currently unplayable
 **Game** | yatka | "Yet Another Tetris Klone" port | Works great
 
+#### Chocolate-Doom
+Doom has also been ported to the handheld via the "Chocolate Doom" source port by neonloop. You can find it packaged up [here](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/gmenunx/chocolate-doom.zip). Extract the files to the root of your SD card. There should be new entries under "Games" and "Settings" for Doom, Doom-Mods, and Doom Setup. 
+
 
