@@ -53,13 +53,13 @@ Some apps and games from MiyooCFW are compatible GmenuNX with little to no modif
 
 Type | Name | Details | Status |
 -----|------|---------|--------|
-**App** | mplayer | Media player | Personally untested
-**App**  | ST | ??? | Personally untested
+**App** | mplayer | Media player | Works
+**App**  | ST | SDL Terminal | Works, but not necessary; Terminal app already included with GmenuNX
 **Emulator** | bittboy-msx | MSX Emulator | Personally untested
 **Emulator** | crocods | Amstrad CPC 6128 Emulator |Personally untested
 **Emulator** | Frodo2go| Commodore 64 Emulator | Personally untested
-**Emulator**| gambatte| GameBoy & GameBoy Color Emulator | Untested, but not necessary; Already included with GmenuNX
-**Emulator**| gpsp_rumble| GameBoy Advance Emulator | Untested, but not necessary; Already included with GmenuNX
+**Emulator**| gambatte| GameBoy & GameBoy Color Emulator | Works, but not necessary; Already included with GmenuNX
+**Emulator**| gpsp_rumble| GameBoy Advance Emulator | Works, but not necessary; Already included with GmenuNX
 **Emulator** | Handy | Atari Lynx Emulator | Untested, but not necessary; Already included with GmenuNX
 **Emulator** | ngpcemu | NeoGeo Pocket/NeoGeo Pocket Color Emulator | Untested, but not necessary; Already included with GmenuNX
 **Emulator** | oswan | Bandai Wonderswan Emulator | Untested, but not necessary; Already included with GmenuNX
@@ -71,8 +71,8 @@ Type | Name | Details | Status |
 **Emulator** | Speccy | Sinclair ZX Spectrum Emulator | Personally untested
 **Emulator** | Stella | Atari 2600 Emulator | Untested, but not necessary; Use port done by Liartes
 **Emulator** | Vectrex | Vectrex Emulator | Untested
-**Game** | Canonball | Canonball game port | Needs additional files
-**Game** | CaveStory | CaveStory game port | Works great, may need files remapped. SDL Cursor always in top-left corner of screen
+**Game** | Canonball | Canonball game port | Works, needs additional files placed under `/Apps/Games/canonball`
+**Game** | CaveStory | CaveStory game port | Works great, may need files remapped. ~~SDL Cursor always in top-left corner of screen~~ Cursor issue fixed by eggs! Download the fixed version here.
 **Game** | CircuitDude | Circuit Dude game by Crait | Works great. Launch `CircuitDude.sh` instead of game binary for remapped controls
 **Game** | EvilAustrailians | Evil Australians game | Works great
 **Game** | gnp | Ganbare Natsuki-san Portable port | Severe graphical issues, currently unplayable
