@@ -21,16 +21,21 @@ Installing MinUI is incredibly easy to do. Once installed, the installer can als
 * You should see a progress bar indicating that MinUI is copying all of it's files to the right places. Once it completes, you will be launched into MinUI and be greeted with instructions on putting MinUI to sleep.
 
 ### Additional Games, Systems and Tools
+
+#### CaveStory & VVVVVVV
 Launching "Tips" from within the "Tools" menu in MinUI will show you a variety of tips and tricks about MinUI. In addition to these, you will be able to find QR codes for some additional games ported to MinUI by the developer [shauniman](https://github.com/shauninman) such as Cave Story and VVVVVV. Installing these is incredibly easy and will usually involve copying a `*.pak` folder to the `\Games\` directory on your MinUI SD card. 
 
+#### Additional System Entries (Turbo CD, Sega 32X, Mega CD, etc.)
 Japanese site "[hebinotsubo](https://sites.google.com/view/hebinotsubo/)" has uploaded a little add-on pack that adds additional menu entries for some of MinUI's supported emulators for systems such as the NEC SuperGrafx and Turbo CD, the Sega 32X and Sega Mega CD. That is available [here](https://drive.google.com/uc?id=1zlFjHXcyfuGqPp9c33cuRcY7lCiopFNS).
 
+#### Liartes' ports
 Another devloper, [liartes](https://github.com/liartes), has created some additional emulators that utilize MinUI's uniform in-game-menu. You can find these here:
 * [Arnold](https://github.com/liartes/arnold_gcw0/releases) - Arnold Amstrad GX4000
 * [Stella](https://github.com/liartes/Stella-3.9.3/releases) - Atari 2600
 * [GnGeo](https://github.com/liartes/gngeo/releases) - Neo Geo AES/MVS
 * [Retro8](https://github.com/liartes/retro8/releases) - Lexaloffline Pico 8
 
+#### Chocolate-Doom
 Doom has also been ported to the handheld via the "Chocolate Doom" source port by [neonloop](https://git.crowdedwood.com/chocolate-doom/). You can find it packaged up and bundled into a `*.pak` [here](https://github.com/tiduscrying/Chocolate-Doom-for-MinUI).
 
 ## GMenuNX
