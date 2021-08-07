@@ -54,7 +54,9 @@ GMenuNX is a more advanced launcher that will be familiar to those who have mess
 ### Additional Games, Systems and Tools
 
 #### MiyooCFW
-Some apps and games from MiyooCFW are compatible GmenuNX with little to no modification. Do note that some of them have issues graphically or with control bindings. These may be fixed further down the line, but for now are being posted as-is. 
+Some apps and games from MiyooCFW are compatible GmenuNX with little to no modification. Do note that some of them have issues graphically ~~or with control bindings.~~ These may be fixed further down the line, but for now are being posted as-is. 
+
+**EDIT 08-06-21:** eggs has released a [new version of GmenuNX](https://www.dropbox.com/s/m488uguncv4woy3/Trimui_GMenuNX_210805.zip) that includes an option to fix games with Miyoo button bindings! After updating to the latest release, you can press SELECT on a link in the "Miyoo" section (or wherever you're storing your Miyoo ports) and go into "EDIT"; There should be an option titled "Miyoo Button Assignment" that is OFF. Select it to turn it on and the controls should be fixed! Thanks, eggs!
 
 Type | Name | Details | Status |
 -----|------|---------|--------|
@@ -78,12 +80,12 @@ Type | Name | Details | Status |
 **Emulator** | Vectrex | Vectrex Emulator | Untested
 **Game** | Canonball | Canonball game port | Works, needs additional files placed under `/Apps/Games/canonball`
 **Game** | CaveStory | CaveStory game port | Works great, may need files remapped. ~~SDL Cursor always in top-left corner of screen~~ Cursor issue fixed by eggs! Download the fixed version here.
-**Game** | CircuitDude | Circuit Dude game by Crait | Works great. Launch `CircuitDude.sh` instead of game binary for remapped controls
+**Game** | CircuitDude | Circuit Dude game by Crait | Works great. Be sure to use Miyoo button assignment option
 **Game** | EvilAustrailians | Evil Australians game | Works great
 **Game** | gnp | Ganbare Natsuki-san Portable port | Severe graphical issues, currently unplayable
 **Game** | Heroes | Heroes of Might and Magic game port | Severe graphical issues, Currently unplayable
 **Game** | Methane | Super Methane Bros. Port | Severe graphical issues, Currently unplayable
-**Game** | MidnightWild | Midnight Wild game by Crait | Works great. Launch `MidnightWild.sh` instead of game binary for remapped controls
+**Game** | MidnightWild | Midnight Wild game by Crait | Works great. Be sure to use Miyoo button assignment option
 **Game** | OpenTyrain | OpenTyrian shmup port | Works great
 **Game** | Quake | Quake game port | Requires additional files; Place full `id1` folder under `/Apps/Games/quake`
 **Game** | Quake 2 | Quake 2 port | Requires additional files; Place full `baseq2` folder under `Apps/Games/quake2`
