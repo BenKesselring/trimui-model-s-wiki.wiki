@@ -20,3 +20,7 @@ Once you've updated to 0.104, you can safely download the `.zip` update for 0.10
 ### Troubleshooting
 If you are having issues getting your device to show up on your PC, you may need to install the Android ADB driver that is included in the PhoenixSuite download from Trimui's website. It should be included under `/PhoenixSuite/Drivers/`.
 
+Russ from RetroGameCorps over on YouTube has done a fantastic job showing how to update the firmware on the TrimUI with his video here. Firmware Flashing instructions begin at 2:18
+
+[![Img alt text](https://img.youtube.com/vi/sifOcAqpQg8/0.jpg)](https://www.youtube.com/watch?v=sifOcAqpQg8&t=138s)
+
