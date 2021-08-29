@@ -81,10 +81,6 @@ Liartes and a few other Discord users in the #trimui-a66 channel of the Retro Ga
 
 It is recommended to get a battery without any additional connector on it since the battery itself is going to be soldered directly to the PCB of the Trimui itself. The original battery will have to (carefully) be de-soldered, however this isn't too challenging since the contacts are quite large and easy to work with.
 
-Below is what the print looks like (credit to Liartes and Float)
-
-<img src="https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/battery-cover/IMG_20210730_194447.jpg" width="650">
-<img src="https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/battery-cover/IMG_20210823_210313.jpg" width="500">
-
+![_Original back plate compared to 3D printed replacement by Liartes](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/battery-cover/IMG_20210730_194447.jpg)
 
 
