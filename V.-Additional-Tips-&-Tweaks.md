@@ -23,6 +23,21 @@ MinUI and GmenuNX use the same emulator for GB/GBC called "Gambatte". This emula
 
 Some borders and palettes can be downloaded from [this](https://github.com/SerjTargarien/gambatte-resources) excellent repo by SerjTargarien. Using the both is as simple as putting the folders in the right place -- `/Roms/GameBoy/.gambatte` for MinUI and `/Apps/gambatte` for GmenuNX. You can select both borders and palettes by going into the emulator options (advanced options on MinUI). 
 
+### PicoArch (RetroArch for MinUI & GmenuNX)
+Thanks to some incredible work from neonloop, a handful of RetroArch cores have been ported to the Trimui! The cores are still a bit of a work in progress, but represent some awesome potential for future systems to show up on the handheld. From neonloop: 
+- Runs libretro cores on TRIMUI. Supports:
+  - Arcade (mame2000)
+  - Game Boy (gambatte)
+  - Game Boy Advance (gpsp)
+  - NES (fceumm)
+  - Super NES (snes9x2002/snes9x2005)
+  - PCE / TurboGrafx-16 (beetle-pce-fast)
+  - PlayStation (pcsx_rearmed)
+  - more to come
+- All emus have fast-forward, soft scaling options, menu+button combo keybindings, per-game config, screenshot, most emus have auto-frameskip based on audio buffer
+
+Zip contains MinUI paks and gmenunx shortcuts for each emu. It will overwrite existing emus in MinUI (except "Super Nintendo (2005)", which needs separate ROM dir), so best to back up or copy only `Games/picoarch.pak` if you want to keep old ones around. In gmenu, will go into separate libretro section. Some don't have icons yet, but you can copy and rename existing icons to match new names. **Grab the latest version from neonloop's git [here](https://files.crowdedwood.com/picoarch.zip).**
+
 ### Custom GnGeo Skin
 Hebinotsubo created a custom dark skin for GnGeo that can be installed by placing it under the `/Emus/NEOGEO.pak` for MinUI or `/Apps/GnGeo` for GmenuNX
 Screenshot of how it's supposed to look below
@@ -48,8 +63,9 @@ Both MinUI and GmenuNX give you options for connecting to your TrimUI via ADB (A
 6. From here you should be able to select other options and browse the files of your device. Note that issuing other ADB commands won't work, but traditional Linux commands _can_ be issued via the Terminal Emulator option. 
 
 ![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/WebADB/Snipaste_2021-07-29_22-00-47.png)
+
 ## Changing the boot logo
-Thanks to a script created by [Eggs](https://www.dropbox.com/s/6pd0du3kjkda5jv/bootlogo_changer.zip) and images made by Japanese blog "[hebinotsubo](https://drive.google.com/uc?id=1NsXr6-W7O77KFdpiOntiQVJubtavmbQ6)", we can change the screen that is displayed when first turning on your TrimUI with a handy-dandy script. By default, you would have to download the images all independently and then rename the script provided by eggs to match the image you want to set as your boot-logo. I streamlined the process and just made scripts for each image and put them in an archive [here](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/boot-logos/bootlogos.zip). If you want to create your own logo, the image file has to be in `*.bmp` format and cannot exceed 512KB.
+Thanks to a script created by [Eggs](https://www.dropbox.com/s/6pd0du3kjkda5jv/bootlogo_changer.zip) and images made by Japanese blog "[hebinotsubo](https://drive.google.com/uc?id=1NsXr6-W7O77KFdpiOntiQVJubtavmbQ6)" and Discord user jdewitz, we can change the screen that is displayed when first turning on your TrimUI with a handy-dandy script. By default, you would have to download the images all independently and then rename the script provided by eggs to match the image you want to set as your boot-logo. I streamlined the process and just made scripts for each image and put them in an archive [here](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/boot-logos/bootlogos.zip). If you want to create your own logo, the image file has to be in `*.bmp` format and cannot exceed 512KB.
 
 1. Download the archive linked above and extract it to your SD card. You should have a folder titled "boot-logos".
 2. Eject your SD card and insert it into your TrimUI. 
@@ -61,6 +77,11 @@ Thanks to a script created by [Eggs](https://www.dropbox.com/s/6pd0du3kjkda5jv/b
 ![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/boot-logos/bootlogos.png)
 
 ## Skinning the stock UI
+Once again with the help from Hebinotsubo, the default stock UI can be skinned to have graphics based on your unit with either PowKiddy or TrimUI branding. These zips are available to be flashed as a normal OS update and should ONLY change the branding for the default theme and nothing else. Note that you MUST be on firmware version 0.105!
+
+* [`TrimuiUpdate_NoLogoSkinA66.zip`](https://github.com/tiduscrying/trimui-model-s-wiki/raw/main/stockui/TrimuiUpdate_NoLogoSkinA66.zip) = Removes all branding from the stock UI
+* [`TrimuiUpdate_PowKiddySkinA66.zip`](https://github.com/tiduscrying/trimui-model-s-wiki/raw/main/stockui/TrimuiUpdate_PowKiddySkinA66.zip) = Changes all branding to PowKiddy
+* [`TrimuiUpdate_TrimuiSkin.zip`](https://github.com/tiduscrying/trimui-model-s-wiki/raw/main/stockui/TrimuiUpdate_TrimuiSkin.zip) = Changes all branding to Trimui
 
 ## Using Headphones via USB-C
 
