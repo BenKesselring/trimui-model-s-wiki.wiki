@@ -37,13 +37,13 @@ This is just a basic Wiki for the Trimui Model S (also known as the PowKiddy A66
   * [Emulation Enhancements](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#emulation-enhancements)
     * [BIOS Files](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#bios-files)
     * [GB/GBC borders](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#gameboygameboy-color-enhancements-colorizationborders)
-    * [GnGeo Skin](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#custom-gngeo-skin)
+  * [PicoArch for MinUI & GmenuNX](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#picoarch-retroarch-for-minui--gmenunx)  
+  * [GnGeo Skin](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#custom-gngeo-skin)
   * [Managing device via USB](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#managing-device-via-usb)
     * [Enable ADB through MinUI](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#enable-adb-through-minui)
     * [Enable ADB through GmenuNX](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#enable-adb-through-gmenunx)
-  * [Changing the boot logo](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#changing-the-boot-logo)
-  * Skinning the stock UI
-  * Using Headphones via USB-C
-  * Upgrading the battery
-  * Larger L & R shoulder buttons
-  * Compatible cases & screen protectors
+  * [Using Headphones via USB-C](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#using-headphones-via-usb-c)
+  * [Replacing (or Upgrading) the Battery](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/V.-Additional-Tips-&-Tweaks#replacing-or-upgrading-the-battery)
+* [VI. Personalization](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/VI.-Personalization)
+  * [Changing the boot logo](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/VI.-Personalization#changing-the-boot-logo)
+  * [Skinning the stock UI](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/VI.-Personalization#skinning-the-stock-ui)
