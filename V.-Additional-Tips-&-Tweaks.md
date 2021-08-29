@@ -58,7 +58,8 @@ Thanks to a script created by [Eggs](https://www.dropbox.com/s/6pd0du3kjkda5jv/b
 5. Based on which image you want to set as your boot logo, select the `.sh` file that matches it and then select "execute". This will apply the image and exit you back to your launcher without any indication it went through -- that's normal.
 6. Reboot your system and enjoy your new logo! 
 
-![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/boot-logos/trimui_logos.png)
+![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/boot-logos/bootlogos.png)
+
 ## Skinning the stock UI
 
 ## Using Headphones via USB-C
