@@ -65,6 +65,13 @@ Both MinUI and GmenuNX give you options for connecting to your TrimUI via ADB (A
 ![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/WebADB/Snipaste_2021-07-29_22-00-47.png)
 
 ## Using Headphones via USB-C
+Due to the TrimUI Model S/PowKiddy A66 lacking a dedicated headphone jack, a USB-C dongle would have to be used to get audio via headphones. It is somewhat unclear what makes a dongle compatible or not, but here are a few that are known to work with the device and both custom launchers.
+
+* [Apple USB-C to 3.5mm Headphone Jack Adapter](https://www.apple.com/shop/product/MU7E2AM/A/usb-c-to-35-mm-headphone-jack-adapter) | $9.00 USD
+* [onn. Auxiliary 3.5mm to USB-C Adapter](https://www.walmart.com/ip/onn-Auxiliary-3-5mm-to-USB-C-Audio-Adapter/768183745) | ~$5.00 USD
+
+**Do note** that some reports have mentioned using USB-C for audio can cause stuttering or lag while playing games on both custom launchers and the stock UI. 
 
 ## Compatible cases
+
 
