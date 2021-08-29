@@ -72,6 +72,19 @@ Due to the TrimUI Model S/PowKiddy A66 lacking a dedicated headphone jack, a USB
 
 **Do note** that some reports have mentioned using USB-C for audio can cause stuttering or lag while playing games on both custom launchers and the stock UI. 
 
-## Compatible cases
+## Replacing (or Upgrading) the Battery
+The battery in the TrimUI Model S/PowKiddy A66 is a **3.7v 500mAh 303450 Li-Po** ([Amazon US](https://www.amazon.com/s?k=3.7V+500mAh+303450+Lipo&ref=nb_sb_noss) | [Aliexpress](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20210828174533&SearchText=3.7V+500mAh+303450+Lipo)). This can either be replaced with the same battery or upgraded if you are willing to 3D print a replacement back shell for your device to accommodate the additional thickness. Liartes has created this 3D model that can be printed to fit the new battery available via [Thingiverse](https://www.thingiverse.com/thing:4902935).
+
+**Note from Liartes about the 3D print:** _Some people reported that they can't screw the custom backplate to their devices. I have calibrated the model using my own printer and indeed it may need some clearance. If you experience this, increasing the width of the model in your slicer from 106mm to 107mm should give you a perfect print._
+
+Liartes and a few other Discord users in the #trimui-a66 channel of the Retro Game Handhelds Discord have found that a **1000mAh 523450 Li-Po** ([Amazon US](https://www.amazon.com/s?k=1000mAh+523450+Li-Po&ref=nb_sb_noss) | [Aliexpress](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20210828174728&SearchText=1000mAh+523450)) battery will work in the device.
+
+It is recommended to get a battery without any additional connector on it since the battery itself is going to be soldered directly to the PCB of the Trimui itself. The original battery will have to (carefully) be de-soldered, however this isn't too challenging since the contacts are quite large and easy to work with.
+
+Below is what the print looks like (credit to Liartes and Float)
+
+<img src="https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/battery-cover/IMG_20210730_194447.jpg" width="650">
+<img src="https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/battery-cover/IMG_20210823_210313.jpg" width="500">
+
 
 
