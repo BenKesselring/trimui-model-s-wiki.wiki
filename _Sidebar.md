@@ -31,3 +31,6 @@
   * Upgrading the battery
   * Larger L & R shoulder buttons
   * Compatible cases & screen protectors
+* [VI. Personalization](https://github.com/tiduscrying/trimui-model-s-wiki/wiki/VI.-Personalization)
+  * Changing the boot logo
+  * Skinning the stock UI
