@@ -1,4 +1,4 @@
-## Emulation Enhancements
+## Emulator Info & Enhancements
 ### BIOS Files
 Most SD cards that are shipped with the device will come with bios files pre-installed (which is somewhat _naughty_). Using GmenuNX or MinUI does not change the fact that you will need BIOS files for specific emulators (PSX, Neo Geo, etc.). 
 
