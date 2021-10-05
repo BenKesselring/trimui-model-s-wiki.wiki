@@ -39,8 +39,8 @@ Thanks to some incredible work from neonloop, a handful of RetroArch cores have 
 Zip contains MinUI paks and gmenunx shortcuts for each emu. It will overwrite existing emus in MinUI (except "Super Nintendo (2005)", which needs separate ROM dir), so best to back up or copy only `Games/picoarch.pak` if you want to keep old ones around. In gmenu, will go into separate libretro section. Some don't have icons yet, but you can copy and rename existing icons to match new names. **Grab the latest version from neonloop's git [here](https://files.crowdedwood.com/picoarch.zip).**
 
 ### Custom GnGeo Skin
-Hebinotsubo created a custom dark skin for GnGeo that can be installed by placing it under the `/Emus/NEOGEO.pak` for MinUI or `/Apps/GnGeo` for GmenuNX
-Screenshot of how it's supposed to look below. Download [here](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/gngeo/gngeo_data.zip)!
+Hebinotsubo created a custom dark skin for GnGeo that can be installed by placing the zipped `gngeo_data.zip` file as-is it under `/Emus/NEOGEO.pak` for MinUI or `/Apps/GnGeo` for GmenuNX
+Screenshot of how it's supposed to look below. Download available [here](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/gngeo/gngeo_data.zip)!
 
 ![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/gngeo/screenshot00.jpg?raw=true)
  
