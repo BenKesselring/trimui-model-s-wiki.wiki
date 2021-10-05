@@ -40,7 +40,7 @@ Zip contains MinUI paks and gmenunx shortcuts for each emu. It will overwrite ex
 
 ### Custom GnGeo Skin
 Hebinotsubo created a custom dark skin for GnGeo that can be installed by placing it under the `/Emus/NEOGEO.pak` for MinUI or `/Apps/GnGeo` for GmenuNX
-Screenshot of how it's supposed to look below
+Screenshot of how it's supposed to look below. Download [here](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/gngeo/gngeo_data.zip)!
 
 ![](https://github.com/tiduscrying/trimui-model-s-wiki/blob/main/gngeo/screenshot00.jpg?raw=true)
  
